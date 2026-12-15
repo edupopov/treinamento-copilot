@@ -48,18 +48,18 @@ O programa reúne **seis módulos de laboratório, em cinco aplicativos**, com *
 
 ### Acesse os laboratórios
 
-Os links abaixo consideram os arquivos na raiz do repositório. Caso você os organize em subpastas, ajuste os caminhos relativos.
+Os materiais estão organizados por aplicativo nas pastas do repositório.
 
 | Trilha | Guia prático | Biblioteca de prompts | Arquivos de apoio |
 |---|---|---|---|
-| Outlook | [Guia](GUIA_LABORATORIO_COPILOT_OUTLOOK.md) | [16 prompts](16_PROMPTS_M365_COPILOT_OUTLOOK.txt) | E-mails fictícios descritos no guia |
-| Teams | [Guia](GUIA_LABORATORIO_COPILOT_TEAMS.md) | [16 prompts](16_PROMPTS_M365_COPILOT_TEAMS.txt) | Roteiro de reunião e conversas simuladas no guia |
-| Excel — Fundamentos | [Guia](README_Laboratorio_M365_Copilot_Excel.md) | [14 prompts](14_Prompts_M365_Copilot_Excel_Contoso.txt) | [Planilha Contoso](Laboratorio_M365_Copilot_Excel_Contoso.xlsx) |
-| Excel — Avançado | [Guia](GUIA_AVANCADO_20_EXERCICIOS_M365_COPILOT_EXCEL.md) | [20 prompts](20_Prompts_Avancados_M365_Copilot_Excel.txt) | [Planilha Contoso](Laboratorio_M365_Copilot_Excel_Contoso.xlsx) |
-| Word | [Guia](GUIA_LABORATORIO_COPILOT_WORD.md) | [16 prompts](16_PROMPTS_M365_COPILOT_WORD.txt) | [Contrato](CONTOSO_Contrato_Compra_Venda_Didatico.docx) · [Relatório de ações](CONTOSO_Relatorio_Acoes_Desempenho_Didatico.docx) |
-| PowerPoint | [Guia](GUIA_LABORATORIO_COPILOT_POWERPOINT.md) | [16 prompts](16_PROMPTS_M365_COPILOT_POWERPOINT.txt) | [Apresentação inicial](CONTOSO_Apresentacao_Inicial_Copilot_PowerPoint.pptx) · [Relatório Word](CONTOSO_Relatorio_Acoes_Desempenho_Didatico.docx) |
+| Outlook | [Guia](OUTLOOK/GUIA_LABORATORIO_COPILOT_OUTLOOK.md) | [16 prompts](OUTLOOK/16_PROMPTS_M365_COPILOT_OUTLOOK.txt) | E-mails fictícios descritos no guia |
+| Teams | [Guia](TEAMS/GUIA_LABORATORIO_COPILOT_TEAMS.md) | [16 prompts](TEAMS/16_PROMPTS_M365_COPILOT_TEAMS.txt) | Roteiro de reunião e conversas simuladas no guia |
+| Excel — Fundamentos | [Guia](EXCEL/README_Laboratorio_M365_Copilot_Excel.md) | [14 prompts](EXCEL/14_Prompts_M365_Copilot_Excel_Contoso.txt) | [Planilha Contoso](EXCEL/Laboratorio_M365_Copilot_Excel_Contoso.xlsx) |
+| Excel — Avançado | [Guia](EXCEL/GUIA_AVANCADO_20_EXERCICIOS_M365_COPILOT_EXCEL.md) | [20 prompts](EXCEL/20_Prompts_Avancados_M365_Copilot_Excel.txt) | [Planilha Contoso](EXCEL/Laboratorio_M365_Copilot_Excel_Contoso.xlsx) |
+| Word | [Guia](WORD/GUIA_LABORATORIO_COPILOT_WORD.md) | [16 prompts](WORD/16_PROMPTS_M365_COPILOT_WORD.txt) | [Contrato](WORD/CONTOSO_Contrato_Compra_Venda_Didatico.docx) · [Relatório de ações](WORD/CONTOSO_Relatorio_Acoes_Desempenho_Didatico.docx) |
+| PowerPoint | [Guia](POWER-POINT/GUIA_LABORATORIO_COPILOT_POWERPOINT.md) | [16 prompts](POWER-POINT/16_PROMPTS_M365_COPILOT_POWERPOINT.txt) | [Apresentação inicial](POWER-POINT/CONTOSO_Apresentacao_Inicial_Copilot_PowerPoint.pptx) · [Relatório Word](WORD/CONTOSO_Relatorio_Acoes_Desempenho_Didatico.docx) |
 
-> **Para instrutores:** o arquivo [Gabarito do Excel Avançado](GABARITO_Avancado_20_Exercicios.txt) contém pistas e respostas de referência. Recomenda-se mantê-lo em área restrita, fora da pasta pública destinada aos alunos.
+> **Para instrutores:** compartilhe o gabarito do Excel Avançado apenas no ambiente reservado aos docentes.
 
 ### Caso integrado: Contoso Brasil
 
